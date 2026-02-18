@@ -1,0 +1,89 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>e Shoe Mart</title>
+	<link href="Login page.css" type="text/css" rel="stylesheet"/>
+	<script>
+		function validateInput(){
+		let username=document.forms.Login.uname.value;
+		let email=document.forms.Login.email.value;
+		let pwd= document.forms.Login.psw.value;
+			
+			
+			
+			if(username == ""){
+				alert("Please Enter the User Name!");
+				document.Login.uname.focus();
+				return false;
+			}else if(email == ""){
+				alert("Please Enter the E-mail!");
+				document.Login.email.focus();
+				return false;
+			}else if(pwd == ""){
+				alert("Please Enter the Password!");
+				document.Login.psw.focus();
+				return false;
+			}
+		}
+	</script>
+	
+	
+</head>
+
+<body>
+<div class="fullpage">
+		<div id="form">
+			<h1>Login </h1>
+		
+			<br>
+			<form name="Login" method="post" onSubmit="validateInput()">					
+					<table width="200" border="0">
+  <tbody>
+    <tr>
+      <td colspan="2"><label>Username</label></td>
+      
+    </tr>
+    <tr>
+      <td colspan="2"><input type="text" placeholder="Username" name="uname" class="input"></td>
+      
+    </tr>
+	<tr>
+      <td colspan="2"><label>E-Mail</label></td>
+     
+    </tr>
+	  <tr>
+      <td colspan="2"><input type="email" placeholder="E-Mail" name="email" class="input"></td>
+      
+    </tr>
+	  <tr>
+      <td colspan="2"><label>Password</label></td>
+      
+    </tr>
+    <tr>
+      <td colspan="2"><input type="password" placeholder="Password" name="psw" class="input"></td>
+      
+    </tr>
+    <tr>
+      <td><input type="submit" value="Login" name="btnlogin" class="button"></td>
+      <td><input type="reset" value="Cancel" name="btncancel" class="button"></td>
+    </tr>
+  </tbody>
+</table>
+
+					
+			</form>
+		    </div>
+	<div class="pic">
+		<img src="2.1.jpg" alt="shoes" width="500" height="450" >
+	</div>
+		    
+	
+	
+		
+	
+	
+	
+</div>
+</body>
+</html>

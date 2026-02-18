@@ -1,0 +1,77 @@
+@import url(https://fonts.googleapis.com/css2?family=Crimson+Pro&family=Literata);
+body{
+	background-color:#1D4D8F;
+	font-family: 'Crimson Pro', serif;
+}
+.fullpage{
+	width:900px;
+	height:550px;
+	margin:10px auto;
+	display:flex;
+	background: #BEBEBE;
+	border-radius:10px;
+	box-shadow:4px 4px 5px gray,-4px -4px 5px gray;
+		
+}
+#form{
+	width:300px;
+	height:450;
+	margin:0px 0px 0px 40px;
+	padding:0px 0px 20px 20px;
+}
+
+h1{
+	text-align:center;
+	font-size: 60px;
+
+	
+}
+.fullpage label{
+	font-size: 20px;
+	font-weight:bold;
+	margin:8px;
+	
+}
+#form .input{
+	padding:10px;
+	margin:8px;
+	outline:none;
+	border:2px solid #A4A3A3;
+	border-radius:10px;
+	
+}
+
+.button{
+	width:100px;
+	font-family:Baskerville, "Palatino Linotype", Palatino, "Century Schoolbook L", "Times New Roman", "serif";
+	font-size:18px;
+	font-weight:800;
+	padding:10px;
+	margin:35px 15px ;
+	outline:none;
+	background: #818181;
+	border-radius:10px;
+}
+.button:hover{
+	background:#003395;
+	color:#FFFFFF;
+	padding:15px
+}
+
+.pic{
+	width:600px;
+	height:auto;
+	
+}
+.pic img{
+	margin:50px;
+	border:1px #959595;
+	border-radius:10px;
+}
+
+.pic img:hover{
+	padding:5px;
+	cursor:pointer;
+}
+
+
